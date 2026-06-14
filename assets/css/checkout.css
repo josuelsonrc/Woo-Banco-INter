@@ -1,0 +1,167 @@
+.wcip-pix-box {
+	box-sizing: border-box;
+	clear: both;
+	width: 100%;
+	max-width: 100%;
+	margin: 24px 0;
+	padding: 20px;
+	border: 1px solid #d6d9dc;
+	border-left: 4px solid #f58220;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.wcip-pix-box *,
+.wcip-pix-box *::before,
+.wcip-pix-box *::after {
+	box-sizing: border-box;
+}
+
+.wcip-pix-box__heading,
+.wcip-pix-box__content {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.wcip-pix-box__heading {
+	justify-content: space-between;
+	margin-bottom: 16px;
+}
+
+.wcip-pix-box__heading h2,
+.wcip-pix-box__details p {
+	margin: 0;
+}
+
+.wcip-pix-box__heading h2 {
+	color: #1d2327;
+	font-size: 24px;
+	line-height: 1.25;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.wcip-pix-box__badge {
+	display: inline-flex;
+	align-items: center;
+	flex: 0 0 auto;
+	padding: 3px 8px;
+	border-radius: 999px;
+	background: #f58220;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1.4;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.wcip-pix-box__qr {
+	flex: 0 0 232px;
+	padding: 6px;
+	border: 1px solid #e2e4e7;
+	background: #fff;
+}
+
+.wcip-pix-box__canvas {
+	display: block;
+	width: 220px;
+	height: 220px;
+}
+
+.wcip-pix-box__details {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.wcip-pix-box__details label {
+	display: block;
+	margin: 14px 0 6px;
+	font-weight: 700;
+}
+
+.wcip-pix-box__code {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	min-height: 96px;
+	padding: 10px;
+	border: 1px solid #d6d9dc;
+	border-radius: 3px;
+	background: #fff;
+	color: #1d2327;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	line-height: 1.5;
+	letter-spacing: 0;
+	resize: vertical;
+	word-break: break-all;
+}
+
+.wcip-pix-box .wcip-pix-box__copy {
+	display: inline-flex !important;
+	align-items: center;
+	justify-content: center;
+	width: auto;
+	min-height: 40px;
+	margin-top: 8px !important;
+	padding: 10px 16px;
+	line-height: 1.2;
+	letter-spacing: 0;
+	white-space: normal;
+}
+
+.wcip-pix-box__status {
+	margin-top: 14px !important;
+	font-weight: 700;
+	color: #59636e;
+}
+
+.wcip-pix-box--paid {
+	border-left-color: #168a55;
+}
+
+.wcip-pix-box--paid .wcip-pix-box__status {
+	color: #168a55;
+}
+
+.wcip-pix-box--expired {
+	border-left-color: #b32d2e;
+}
+
+.wcip-pix-box--expired .wcip-pix-box__status {
+	color: #b32d2e;
+}
+
+.wcip-woodmart-active .wd-content-layout .wcip-pix-box,
+.wcip-elementor-active .elementor-widget-woocommerce-checkout-page .wcip-pix-box,
+.wcip-elementor-active .elementor-widget-woocommerce-my-account .wcip-pix-box {
+	float: none;
+	overflow: hidden;
+}
+
+@media (max-width: 640px) {
+	.wcip-pix-box {
+		padding: 16px;
+	}
+
+	.wcip-pix-box__heading {
+		align-items: flex-start;
+		gap: 10px;
+	}
+
+	.wcip-pix-box__content {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.wcip-pix-box__qr {
+		align-self: center;
+		flex-basis: auto;
+	}
+
+	.wcip-pix-box .wcip-pix-box__copy {
+		width: 100% !important;
+	}
+}
